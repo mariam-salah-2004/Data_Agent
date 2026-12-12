@@ -7,12 +7,6 @@ A multi-agent system built with **LangGraph** that takes a question typed in the
 
 No SQL to write, no scripts to run by hand. Just ask.
 
-```
-You > Which city has the most users?
-
-[Route: SQL]
-Agent > Cairo has the most users, with ...
-```
 
 ---
 
