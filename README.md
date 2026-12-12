@@ -115,7 +115,6 @@ The loop ends when the model stops calling tools, with a cap on tool rounds to a
 │   └── etl_tools.py         # extract / transform helpers
 ├── data/                    # sample ride-hailing dataset (CSV)
 │   └── extract/             # output folder for extracted API data
-├── .env.example             # template for your environment variables
 └── pyproject.toml
 ```
 
@@ -146,17 +145,6 @@ A synthetic ride-hailing dataset with five related tables:
 - A free **Groq API key** from [console.groq.com](https://console.groq.com)
 - [`uv`](https://docs.astral.sh/uv/) (recommended) or `pip`
 
-### Installation
-
-```bash
-# 1. Clone the repo
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
-
-# 2. Install dependencies
-uv sync
-# or: pip install -e .
-```
 
 ### Configuration
 
@@ -175,8 +163,6 @@ database=your_database
 user=your_user
 password=your_password
 ```
-
-> ⚠️ Never commit your `.env` file. It is already listed in `.gitignore`.
 
 ### Load the sample data
 
@@ -217,9 +203,6 @@ What is the total amount of successful payments per payment method?
 I want to extract the data from the API endpoint 'https://jsonplaceholder.typicode.com/users' and save it to data/extract folder in csv format
 ```
 
-```
-I want to extract the data from the API endpoint 'https://raw.githubusercontent.com/PokeAPI/api-data/master/data/api/v2/pokemon/index.json' and save it to data/extract folder in csv format
-```
 
 Extracted files are written to `data/extract/extracted_data.<format>`.
 
